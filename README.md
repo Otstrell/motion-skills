@@ -24,7 +24,7 @@ Copy a skill folder into your agent's skills directory.
 Claude Code, for all projects:
 
 ```bash
-git clone https://github.com/<owner>/motion-skills
+git clone https://github.com/Otstrell/motion-skills
 cp -r motion-skills/skills/living-ui ~/.claude/skills/
 cp -r motion-skills/skills/video-motion ~/.claude/skills/
 ```
